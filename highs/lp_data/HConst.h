@@ -362,7 +362,7 @@ const double kHighsIllegalComplementarityViolation = kHighsInf;
 const HighsInt kHighsIllegalComplementarityCount = -1;
 
 // Maximum upper bound on semi-variables
-const double kMaxSemiVariableUpper = 1e5;
+const double kMaxSemiVariableUpper = 1e6;
 
 // Limit on primal values being realistic
 const double kExcessivePrimalValue = 1e25;
